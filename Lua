@@ -1,1 +1,1 @@
-loadstring(game:HttpGet("https://cdn.sourceb.in/bins/k6Q2gFnqxY/0"))()
+loadstring(game:HttpGet("https://api.elysium-on.top/files/v4/loaders/ceba11a9687674eee13817d34d8b56edde.lua"))()
