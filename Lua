@@ -1,1 +1,1 @@
-loadstring(game:HttpGet("https://raw.githubusercontent.com/swiftraws/mm2.auto.farm/refs/heads/main/lua"))()
+loadstring(game:HttpGet("https://cdn.sourceb.in/bins/k6Q2gFnqxY/0"))()
